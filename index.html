@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind CSS Web Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-indigo-600">MyWebsite</h1>
+      
+      <!-- Menu -->
+      <ul id="menu" class="hidden md:flex space-x-6 text-gray-700">
+        <li><a href="#home" class="hover:text-indigo-600">Home</a></li>
+        <li><a href="#about" class="hover:text-indigo-600">About</a></li>
+        <li><a href="#services" class="hover:text-indigo-600">Services</a></li>
+        <li><a href="#testimonials" class="hover:text-indigo-600">Testimonials</a></li>
+        <li><a href="#contact" class="hover:text-indigo-600">Contact</a></li>
+      </ul>
+
+      <!-- Mobile button -->
+      <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none text-2xl">☰</button>
+    </div>
+
+    <!-- Mobile menu -->
+    <!-- Mobile menu -->
+<div id="mobile-menu" class="hidden absolute top-16 left-0 w-full bg-white shadow-md md:hidden">
+  <a href="#home" class="block px-6 py-3 hover:bg-gray-100">Home</a>
+      <a href="#about" class="block px-6 py-3 hover:bg-gray-100">About</a>
+      <a href="#services" class="block px-6 py-3 hover:bg-gray-100">Services</a>
+      <a href="#testimonials" class="block px-6 py-3 hover:bg-gray-100">Testimonials</a>
+      <a href="#contact" class="block px-6 py-3 hover:bg-gray-100">Contact</a>
+</div>
+
+  </nav>
+
+  <!-- Hero Section -->
+  <!-- Hero Section -->
+  <section id="home" class="bg-indigo-600 text-white pt-32 pb-20">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-4xl md:text-6xl font-bold mb-6">Build Stunning Websites with Tailwind</h2>
+      <p class="text-lg md:text-xl mb-8">Fast, responsive, and modern design made simple.</p>
+      <a href="#services" class="bg-white text-indigo-600 px-6 py-3 rounded-full font-semibold shadow hover:bg-gray-200">Get Started</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-12">About Us</h3>
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <img src="images/about.jpeg" alt="About" class="rounded-2xl shadow">
+      <div>
+        <h4 class="text-2xl font-semibold mb-4">Who We Are</h4>
+        <p class="mb-4">We are a team of creative developers passionate about building modern, responsive, and user-friendly websites using Tailwind CSS.</p>
+        <p>Our mission is to simplify web development and help businesses build powerful online presences with clean design.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-12">Our Services</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h4 class="text-xl font-semibold mb-4">🌐 Web Development</h4>
+          <p>Custom websites built with modern technologies and responsive design.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h4 class="text-xl font-semibold mb-4">🎨 UI/UX Design</h4>
+          <p>Beautiful, user-friendly designs to enhance customer experience.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h4 class="text-xl font-semibold mb-4">⚡ Performance Optimization</h4>
+          <p>Fast-loading, SEO-friendly websites optimized for all devices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="py-20 max-w-7xl mx-auto px-6">
+  <h3 class="text-3xl font-bold text-center mb-12">What Clients Say</h3>
+  <div class="grid md:grid-cols-2 gap-10">
+    
+    <!-- Testimonial 1 -->
+    <div class="bg-white p-6 rounded-2xl shadow flex flex-col md:flex-row items-center md:items-start gap-6">
+      <img src="images/testimony_1.jpeg" 
+           alt="John Doe" 
+           class="w-20 h-20 rounded-full shadow">
+      <div>
+        <p class="mb-4 text-gray-700">“They built us an amazing website that boosted our business. Highly recommend!”</p>
+        <h4 class="font-semibold text-indigo-600">John Doe</h4>
+        <p class="text-sm text-gray-500">CEO, Startup Inc.</p>
+      </div>
+    </div>
+
+    <!-- Testimonial 2 -->
+    <div class="bg-white p-6 rounded-2xl shadow flex flex-col md:flex-row items-center md:items-start gap-6">
+      <img src="images/testimony_2.jpeg" 
+           alt="Sarah Smith" 
+           class="w-20 h-20 rounded-full shadow">
+      <div>
+        <p class="mb-4 text-gray-700">“Professional, responsive, and creative. The best web team we’ve worked with.”</p>
+        <h4 class="font-semibold text-indigo-600">Sarah Smith</h4>
+        <p class="text-sm text-gray-500">Founder, Creative Co.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-8">Contact Us</h3>
+      <form class="bg-white p-8 rounded-2xl shadow space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full p-3 border rounded-lg">
+        <input type="email" placeholder="Your Email" class="w-full p-3 border rounded-lg">
+        <textarea placeholder="Your Message" class="w-full p-3 border rounded-lg h-32"></textarea>
+        <button class="bg-indigo-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-indigo-700">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-8">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+      <p>&copy; 2025 MyWebsite. All rights reserved.</p>
+      <div class="flex space-x-4 mt-4 md:mt-0">
+        <a href="#" class="hover:text-white">Facebook</a>
+        <a href="#" class="hover:text-white">Twitter</a>
+        <a href="#" class="hover:text-white">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript for Toggle -->
+  <script>
+    const btn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    btn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+
+</body>
+</html>
